@@ -1,20 +1,16 @@
 {
   "build_id": "dev",
   "commit_hash": "dev",
-  "build_date": "2026-12-30T09:52:42.645Z",
+  "build_date": "2026-12-30T10:56:45.804Z",
   "app_version": "staging",
   "required_schema_version": 27,
   "assets": {
-    "ActivityReportsPage-ndMd_nsX.js": "77631dc65c6f0d3461ef6eed71d5b369d0667bdc05c2f0d8e154a7ddaa19fd41",
-    "ExecutiveEmployeeDetailPage-vNaU2MEK.js": "a6965eeab9421d82e3b0c42f27726f1012420e4ead2d77d8597aa48973904620",
-    "ManagerReportsPage-C3E9QnAK.js": "c6facd2777eab972ae0bae2c76a0b13fcb91319468e863dd598735f96f7d22c3",
-    "TrackingExplorerModal-vh_z61T2.js": "e3c73ffad1eceafc1f363e9860b94f28a17d63273764ab4ef33c3f1f0311d3a4",
-    "executiveFormat-aeaNQgjb.js": "cadfa8b33def90790a3620b5d4ac287a22534dccaf4108666195468182cdd0d8",
-    "index-CPlVPnNT.css": "5631e91c790fa622a8eaa92a7d9ee96e580b5ae97efccff1f83d1bf0223cc567",
-    "index-DkZ8G3Tq.js": "dfb856b50c67dedf9a3dce05096d4675af2a8eac042a3b28c3fd2996b9ccbfd8",
-    "index-DnUmVmNd.js": "679d05e6d575a6b62606efab4bca217f9759c0b0e166012bbab7316c1079cb64",
-    "pdfExporter-wqlwYI4Q.js": "bb935e7e4cd03ade7de615fe4288b881794ee7e6ff517068f1b166639afcb7be",
-    "tracking-service-BMWt7U9R.js": "7f7df3c6a38644c0564aaa24e777d0c4f39a1a8d76c91383c3a851ac04c7f377",
+    "ActivityReportsPage-3ktBMsk7.js": "a2d2d6bc8032612d11cfaa257fc55b0c411ec066fecd7177a7cbf0b77bca514e",
+    "ManagerReportsPage-BSV88IRu.js": "1e4567e47fb338c214969b4be0505574bcef4ad0bc733e222d2833cf873da843",
+    "TrackingExplorerModal-CbZFeHKW.js": "618a5eb728413083e31dd77c02b527769e1defd6982e6df7fb1c3cfc6fac6232",
+    "index-B9SRfkXO.js": "5d27d6f1677bda72262a13f013c82555b0437dcad5561a46fbbd39fab930e104",
+    "index-DEdI_XMD.css": "eef557def0520af7a3f832034e530439f3228924350b5839266d24e35af5ef5e",
+    "tracking-service-2AkeK4N1.js": "64f945d280c342b5d4fc7473a76779f3be21e0d89cfde2ae7dd869eabf1e9afb",
     "tracking-service.web-C6FsSjHz.js": "4f9f2f1b09af90275e345fe112759fcac040e82de91ee975b18cd05ffd98375a"
   }
 }
