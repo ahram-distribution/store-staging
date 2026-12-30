@@ -1,16 +1,17 @@
 {
   "build_id": "dev",
   "commit_hash": "dev",
-  "build_date": "2026-12-30T12:46:33.802Z",
+  "build_date": "2026-12-30T13:56:09.581Z",
   "app_version": "staging",
   "required_schema_version": 7,
   "assets": {
-    "ActivityReportsPage-DyBIxzEt.js": "d5467dd3aec7f945d2f06e8cc6014e4749fb1d55df9ece6c6f0cec2f5fa75cf1",
-    "ManagerReportsPage-DQVIF23g.js": "4e804c88a10f809622c41e9f0920dbf0d1f40e65baeb5898daf0903a75d84234",
-    "TrackingExplorerModal-Bgmp78Pl.js": "da0ecef1d30e83996d9534ec11d0ce22fb8a7a273d62d676d2c2694759428e46",
-    "index-BLoaFm8Q.css": "6496633516a27d48577c6b397672736d2a72af80c5f7fc3599db08bfc20cfdf4",
-    "index-Ce3pGgZ-.js": "19c86148b8f8934d1235d15996c5fa771c48024cc64c863610ca5f0204bdbc15",
-    "tracking-service-Dz2LwS9Y.js": "e0bdcd69abfbc3ab31133e960f6882529472fbaadc84e101e9cce15dd7bc58df",
+    "ActivityReportsPage-7bqxxVEm.js": "779dbed7adaf4a455145a8ba9d79f54e62642b279bbfa0012f6624c49f5ae3eb",
+    "ManagerReportsPage-B5hdLGMu.js": "c2f9ecaeb3c66478e4953e3c40b15dae97e52d9da9b18b4116d9a72fdbf96422",
+    "TrackingExplorerModal-BVp2hjvh.js": "ede371f4fb945a96d6fbfe243cdc7e763f3563e81ef95ed0d4f17ae5c05cbb55",
+    "index-B8HcB40T.js": "cfe9c5d5a49a3cb56c66fcc4a61d17e7ddf3fefbb43a972e1cb0a5e6767d7dca",
+    "index-CtlYl9AV.css": "45e451755054392424c9cd19dcc608b1ecaf1aa27118ef03a7a57dbdf14ceb9e",
+    "productImportTemplate.worker-7mw6aSRl.js": "ad6c81ea1fe9299a1c17fd0d9fd16b1ea5f2c051db6dc71dc81e913d0fbee42d",
+    "tracking-service-D6h6D9GI.js": "ee88667d05378299cfe9afcf3524a585a58d9dad2cdb186df6ea9c86c0a68b62",
     "tracking-service.web-C6FsSjHz.js": "4f9f2f1b09af90275e345fe112759fcac040e82de91ee975b18cd05ffd98375a"
   }
 }
