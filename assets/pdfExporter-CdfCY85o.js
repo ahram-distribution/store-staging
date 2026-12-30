@@ -1,4 +1,4 @@
-import{g}from"./index-B_vrd8_r.js";function x(){return`
+import{g}from"./index-Cs-XnboQ.js";function x(){return`
     @page { size: A4; margin: 18mm 15mm }
     * { box-sizing: border-box; }
     body {
