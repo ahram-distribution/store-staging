@@ -1,17 +1,17 @@
 {
   "build_id": "dev",
   "commit_hash": "dev",
-  "build_date": "2027-01-02T10:13:53.498Z",
+  "build_date": "2027-01-02T12:01:45.121Z",
   "app_version": "staging",
   "required_schema_version": 7,
   "assets": {
-    "ActivityReportsPage-Cgaot1hE.js": "014bb97cdb344f5bd5b452f998bd66193e0f3909bbbfe13c2aa342e335618270",
-    "ManagerReportsPage-Bc6Wx7Qd.js": "12aed852a65ffeb48cafa5126c33b98a62c55a836bd3ee5f62f9a6c48cabd428",
-    "TrackingExplorerModal-7H__iQm-.js": "93b44354c19fee157cc170c5188a59007668c0a558aada67001b10999b141401",
-    "index-Bi6ZLTqN.css": "3100a055f277a98e3d432d4b9521093c91246b605823c747a8b434bd1172497a",
-    "index-C3Qxh4IN.js": "41c23797d12c552e4d81c4b04661b07f9e9ea3703f6d28a8ec320e3c6d531399",
+    "ActivityReportsPage-WGse2Xns.js": "8ca1c7a15c542c0dc9d2232a7d0e95e9dc5a5b7e91fb5b2c9293757f9f6499a6",
+    "ManagerReportsPage-7nsww1KW.js": "e2861017bf6dadb081da7e6b20d698b738641e52db25cc7e187ad6f2bd9bf00f",
+    "TrackingExplorerModal-Dr0iPKxC.js": "3f3acd051f0070166272cd08b5071c35c1744015033e9cc8d0b46c20c14ca92c",
+    "index-BNxT7ql6.js": "e85810aa8cf168d149b0f9a771422e85792346e58adbcd2d04fab061e01c1f06",
+    "index-Bl0dExWV.css": "368ff54e51152c10e813ddb9410f690cc9322f630e2e5186b6d469c7117ac248",
     "productImportTemplate.worker-7mw6aSRl.js": "ad6c81ea1fe9299a1c17fd0d9fd16b1ea5f2c051db6dc71dc81e913d0fbee42d",
-    "tracking-service-BmhfnjYg.js": "193cdea232b35b167b26eb42bcef3c4644db7e2adec1f237fd70ea435050ed52",
+    "tracking-service-B-Ps2o6r.js": "812a01c2de8761759e4dc5ba5a3416d5afa2b852bf1560d109dbf3fcb1bcae6f",
     "tracking-service.web-C6FsSjHz.js": "4f9f2f1b09af90275e345fe112759fcac040e82de91ee975b18cd05ffd98375a"
   }
 }
